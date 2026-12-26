@@ -27,4 +27,4 @@ Pretraining updates 100% of weights from scratch. Four safety belts keep it from
 
 Want to run the 11 CPU unit tests or reproduce the healthy vs. exploding A100 pretraining runs?
 
-👉 Read **[AGENT_REPLICATE.md](./AGENT_REPLICATE.md)**
+Read **[AGENT_REPLICATE.md](./AGENT_REPLICATE.md)**
